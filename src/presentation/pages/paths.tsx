@@ -1,5 +1,5 @@
 import React, { ReactNode } from "react"
-import { Navigate } from "react-router-dom"
+import { Navigate } from "react-router"
 
 import Login from "./login"
 import GoogleCallback from "./google_callback"
