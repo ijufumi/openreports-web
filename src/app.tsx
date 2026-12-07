@@ -1,5 +1,5 @@
 import React, { FC, ReactNode } from "react"
-import { BrowserRouter, Routes, Route } from "react-router-dom"
+import { BrowserRouter, Routes, Route } from "react-router"
 import { ChakraProvider, Box, Flex, Text } from "@chakra-ui/react"
 import { observer } from "mobx-react"
 
